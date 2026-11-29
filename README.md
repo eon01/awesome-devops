@@ -127,6 +127,10 @@ Tools
 -	[Travis](https://travis-ci.org/)
 -	[Gitlab CI](https://about.gitlab.com/)
 
+### Automation
+
+-	[Cron Generator](https://freetools.nife.io/cron-generator/) - Build cron expressions visually.
+
 Misc
 ----
 
